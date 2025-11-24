@@ -39,3 +39,5 @@ else:
 # Print the average score
 print("Your average is:", average)
 
+# Code complete
+
