@@ -6,7 +6,7 @@
 #
 #     Process average = (exam1 + exam2 + exam3) / 3
 #
-#     IF average >= 60
+#     If average >= 60
 #         Print "You passed!"
 #     ELSE
 #         Print "You failed."
@@ -15,7 +15,7 @@
 #     Print the average
 # End
 
-# Grade Calculator Program
+# Grade Calculator
 
 # Ask the user for three exam scores
 # Get the first score from the user
